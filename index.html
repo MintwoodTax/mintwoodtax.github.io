@@ -5,21 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mintwood Tax Advisors</title>
 <meta name="description" content="Your accounting department and your tax advisor, in one firm. Monthly accounting, payroll, tax filings and CFO-level advisory for business owners — plus personal tax and planning.">
-<link rel="icon" href="assets/img/shield-navy.png">
+<link rel="icon" href="assets/img/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+<link rel="stylesheet" href="assets/css/brand.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="site-header__inner">
-    <a class="brand" href="index.html"><img src="assets/img/logo-navy.png" alt="Mintwood Tax Advisors"></a>
-    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('is-open')">&#9776;</button>
+    <a class="brand" href="index.html"><img src="assets/img/logo-color.png" alt="Mintwood Tax Advisors"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav" onclick="document.getElementById('nav').classList.toggle('is-open')">&#9776;</button>
     <nav class="nav" id="nav">
       <a href="business.html">Business</a>
       <a href="personal.html">Personal</a>
       <a href="planning.html">Tax Planning</a>
+      <a href="automation.html">Automation</a>
       <a href="tel:+12794001850" class="nav__phone">(279) 400-1850</a>
       <a class="btn btn--ghost" href="https://vincenziniaccounting.taxdome.com/login">Client Portal</a>
+      <a class="btn btn--gold" href="https://calendly.com/mintwoodtax/initial-client-consultation">Book a Consultation</a>
     </nav>
   </div>
 </header>
@@ -27,6 +32,7 @@
 <section class="hero hero--home">
   <div class="wrap">
     <div class="hero__text">
+      <p class="eyebrow">Your partner in business, accounting, and tax strategy.</p>
       <h1>Your accounting department and your tax advisor, in one firm.</h1>
       <p class="lede">We close the books, file the returns, and interpret the numbers, so you can mitigate tax and meet your financial goals.</p>
       <div class="btn-row">
@@ -39,25 +45,28 @@
 
 <section class="section">
   <div class="wrap">
-    <div class="grid grid--3 routes">
+    <div class="grid grid--3">
 
-      <a class="route" href="business.html">
-        <p class="eyebrow">For your business</p>
-        <p class="route__text">Monthly accounting, payroll, every recurring filing, and CFO-level advisory when you want it.</p>
-        <span class="route__cta">Business Services &rarr;</span>
-      </a>
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"/></svg></div>
+        <h3>For your business</h3>
+        <p>Monthly accounting, payroll, every recurring filing, and CFO-level advisory when you want it.</p>
+        <a class="btn btn--navy" href="business.html">Business Services</a>
+      </div>
 
-      <a class="route" href="personal.html">
-        <p class="eyebrow">For your personal taxes</p>
-        <p class="route__text">Your return prepared and filed, with planning and representation layered on as your situation gets more complex.</p>
-        <span class="route__cta">Personal Services &rarr;</span>
-      </a>
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg></div>
+        <h3>For your personal taxes</h3>
+        <p>Your return prepared and filed, with planning and representation layered on as your situation gets more complex.</p>
+        <a class="btn btn--navy" href="personal.html">Personal Services</a>
+      </div>
 
-      <a class="route" href="planning.html">
-        <p class="eyebrow">Tax planning</p>
-        <p class="route__text">Most tax savings are decided before December 31. Planning happens during the year, while you can still act on it.</p>
-        <span class="route__cta">Tax Planning &rarr;</span>
-      </a>
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></div>
+        <h3>Tax planning</h3>
+        <p>Most tax savings are decided before December 31. Planning happens during the year, while you can still act on it.</p>
+        <a class="btn btn--navy" href="planning.html">Tax Planning</a>
+      </div>
 
     </div>
   </div>
@@ -65,13 +74,52 @@
 
 <section class="section section--tint">
   <div class="wrap">
-    <div class="narrow">
-      <p class="eyebrow">About</p>
-      <h2>Advice from first-hand experience.</h2>
-      <hr class="rule-gold">
-      <p>Mintwood Tax Advisors is led by Travis Vincenzini, EA. The person who reviews your books is the person who files your return and sits in your planning meeting.</p>
-      <p>Behind that is hands-on experience across monthly close, inventory and job costing, multi-location payroll, cash flow forecasting and the customized KPI reporting owners actually make decisions from.</p>
-      <p>We also improve the systems underneath. We build automations, connect accounting, payroll and operations software that was never designed to work together, and replace manual spreadsheet work with processes that run on their own, so a finance department closes faster with fewer errors and far less re-keying. Then we maintain them, keeping pace with changes in AI and security.</p>
+    <div class="split">
+      <div class="narrow">
+        <p class="eyebrow">About</p>
+        <h2>Advice from first-hand experience.</h2>
+        <hr class="rule-gold">
+        <p>Mintwood Tax Advisors is led by Travis Vincenzini, EA. The person who reviews your books is the person who files your return and sits in your planning meeting.</p>
+        <p>Behind that is hands-on experience across monthly close, inventory and job costing, multi-location payroll, cash flow forecasting and the customized KPI reporting owners actually make decisions from.</p>
+      </div>
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.4"/><path d="M4.5 20a7.5 7.5 0 0 1 15 0"/></svg></div>
+        <h3>What that means in practice</h3>
+        <ul class="list">
+          <li>One person across the books, the return and the planning &mdash; nothing handed to a preparer who has never seen the business</li>
+          <li>An Enrolled Agent who can represent you before the IRS directly, rather than referring it out</li>
+          <li>A standing conversation through the year, not a file that reopens each March</li>
+          <li>Scope and fee written down before anything starts</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--navy">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <p class="eyebrow">Systems and automation</p>
+        <h2>The other half of the job: the systems underneath.</h2>
+        <hr class="rule-gold">
+        <p>We also improve the systems underneath. We build automations, connect accounting, payroll and operations software that was never designed to work together, and replace manual spreadsheet work with processes that run on their own, so a finance department closes faster with fewer errors and far less re-keying. Then we maintain them, keeping pace with changes in AI and security.</p>
+        <div class="btn-row"><a class="btn btn--gold" href="automation.html">Systems and Automation</a></div>
+      </div>
+      <div class="art-wrap">
+      <svg class="art" viewBox="0 0 420 300" role="img" aria-label="Four source systems feeding one ledger, which produces statements, KPIs and filings." fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <g class="a-chip" stroke-width="1.4"><rect x="8" y="30" width="92" height="34" rx="9"/><rect x="8" y="88" width="92" height="34" rx="9"/><rect x="8" y="146" width="92" height="34" rx="9"/><rect x="8" y="204" width="92" height="34" rx="9"/></g>
+        <g class="a-text" text-anchor="middle"><text x="54" y="52">Ledger</text><text x="54" y="110">Payroll</text><text x="54" y="168">Operations</text><text x="54" y="226">Banking</text></g>
+        <g class="a-edge" stroke-width="1.6"><path d="M100 47h28c9 0 14 6 14 14v56"/><path d="M100 105h18c9 0 14 6 14 14v6"/><path d="M100 163h18c9 0 14-6 14-14v-6"/><path d="M100 221h28c9 0 14-6 14-14v-56"/></g>
+        <rect class="a-panel a-gold-s" x="142" y="112" width="116" height="48" rx="11" stroke-width="1.6"/>
+        <text class="a-strong" x="200" y="134" text-anchor="middle">One ledger</text>
+        <text class="a-small" x="200" y="150" text-anchor="middle" style="font-size:11px">classified on arrival</text>
+        <path class="a-gold-s" d="M258 136h24" stroke-width="1.6"/>
+        <g class="a-gold-chip" stroke-width="1.4"><rect x="300" y="72" width="104" height="34" rx="9"/><rect x="300" y="119" width="104" height="34" rx="9"/><rect x="300" y="166" width="104" height="34" rx="9"/></g>
+        <g class="a-text" text-anchor="middle"><text x="352" y="94">Statements</text><text x="352" y="141">KPI dashboard</text><text x="352" y="188">Filings</text></g>
+        <path class="a-gold-s" d="M300 89h-18v47M300 183h-18v-47" stroke-opacity=".7" stroke-width="1.4"/>
+      </svg>
+    </div>
     </div>
   </div>
 </section>
@@ -100,6 +148,7 @@
           <li><a href="business.html">Business Services</a></li>
           <li><a href="personal.html">Personal Services</a></li>
           <li><a href="planning.html">Tax Planning</a></li>
+          <li><a href="automation.html">Automation</a></li>
         </ul>
       </div>
       <div>
@@ -118,5 +167,6 @@
   </div>
 </footer>
 
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

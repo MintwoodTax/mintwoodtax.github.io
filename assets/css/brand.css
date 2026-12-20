@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Mintwood Tax Advisors — brand tokens
+   Generated from 00 Firm Branding and Design/Brand Guide/Mintwood_Brand_Guide.md
+   Adopted 19 December 2026. Change the guide first, then this file.
+
+   This is the ONLY place brand values are defined. Nothing else in the site
+   should contain a hex code or a font name.
+   ========================================================================== */
+
+:root {
+  /* --- Brand ----------------------------------------------------------- */
+  --navy:        #021D31;   /* primary: headings, nav, links, dark bands     */
+  --navy-soft:   #0B2C45;   /* supporting navy where two dark areas meet     */
+  --gold:        #BE9650;   /* rules, underlines, accents. NEVER type        */
+  --gold-deep:   #9C7836;   /* hover states; the only gold allowed as text   */
+  --green:       #3A5736;   /* the leaf. Growth, favourable, confirmation    */
+
+  /* --- Neutrals -------------------------------------------------------- */
+  --body-text:   #2B2F33;
+  --muted:       #6B7280;
+  --rule:        #D9DEE3;
+  --tint:        #F5F7F9;
+  --white:       #FFFFFF;
+
+  /* --- Semantic -------------------------------------------------------- */
+  --attention:   #BE9650;   /* as a FILL or BAR only                         */
+  --urgent:      #B3261E;
+
+  /* --- Type ------------------------------------------------------------
+     No web font is being purchased. Palatino Linotype ships with Windows and
+     Microsoft 365; Palatino covers macOS and iOS; Georgia is the universal
+     fallback and is close enough that the page does not change character.
+     Matching the documents matters more here than novelty: a client who gets
+     a letter and then visits the site should feel one firm.                */
+  --serif: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans:  "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+
+  /* --- Layout ---------------------------------------------------------- */
+  --wrap:   1120px;
+  --gutter: 24px;
+  --radius: 3px;
+}
+
+/* ===========================================================  CONTRAST  ===
+   These are measured WCAG 2.1 ratios, not preferences. The gold rule is the
+   one that gets broken most often, so it is stated as code rather than prose.
+
+     navy on white .............. 17.18 : 1   ok
+     navy-soft on white ......... 14.38 : 1   ok
+     green on white ..............8.09 : 1   ok
+     muted on white .............. 4.83 : 1   ok, body text and above
+     gold-deep on white .......... 4.07 : 1   LARGE TEXT ONLY (>=14pt bold)
+     GOLD ON WHITE ............... 2.74 : 1   FAILS AT EVERY SIZE
+     navy on gold ................ 6.27 : 1   ok  <- the correct way to use gold
+     white on gold ............... 2.74 : 1   FAILS
+     green on navy ............... 2.12 : 1   FAILS - never reverse green
+
+   The rule in one line: GOLD IS A FILL OR A BAR, NEVER TYPE. Anything sitting
+   on gold is navy. ========================================================= */
+
+.on-gold      { background: var(--gold); color: var(--navy); }
+.rule-gold    { border-bottom: 2px solid var(--gold); }
+.text-accent  { color: var(--navy); }        /* not gold - see above          */
+
+/* Do not write: color: var(--gold) on a light background. If a linter is ever
+   added to this repo, make that an error. */

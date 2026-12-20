@@ -5,33 +5,64 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tax Planning | Mintwood Tax Advisors</title>
 <meta name="description" content="Most tax savings are decided before December 31. Tax planning is the work of changing the number while you still can.">
-<link rel="icon" href="assets/img/shield-navy.png">
+<link rel="icon" href="assets/img/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+<link rel="stylesheet" href="assets/css/brand.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="site-header__inner">
-    <a class="brand" href="index.html"><img src="assets/img/logo-navy.png" alt="Mintwood Tax Advisors"></a>
-    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('is-open')">&#9776;</button>
+    <a class="brand" href="index.html"><img src="assets/img/logo-color.png" alt="Mintwood Tax Advisors"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav" onclick="document.getElementById('nav').classList.toggle('is-open')">&#9776;</button>
     <nav class="nav" id="nav">
       <a href="business.html">Business</a>
       <a href="personal.html">Personal</a>
       <a href="planning.html" class="is-active">Tax Planning</a>
+      <a href="automation.html">Automation</a>
       <a href="tel:+12794001850" class="nav__phone">(279) 400-1850</a>
       <a class="btn btn--ghost" href="https://vincenziniaccounting.taxdome.com/login">Client Portal</a>
+      <a class="btn btn--gold" href="https://calendly.com/mintwoodtax/initial-client-consultation">Book a Consultation</a>
     </nav>
   </div>
 </header>
 
-<section class="hero hero--inner">
+<section class="hero hero--inner hero--split">
   <div class="wrap">
+    <div class="hero__text">
     <p class="eyebrow">Tax planning</p>
     <h1>Most tax savings are decided before December 31.</h1>
     <p class="lede">Tax planning is the work of changing the number while you still can. It is a different job from filing the return, and it happens on a different calendar.</p>
     <div class="btn-row">
       <a class="btn btn--gold" href="https://calendly.com/mintwoodtax/initial-client-consultation">Book a Consultation</a>
       <a class="btn btn--ghost-light" href="personal.html">See personal plans</a>
+    </div>
+    </div>
+    <div class="art-wrap">
+      <svg class="art" viewBox="0 0 540 420" role="img" aria-label="A year axis showing the window in which decisions can still change the tax, closing on December 31, with the return filed afterwards in April." fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+        <rect class="a-wash" x="40" y="150" width="340" height="112" rx="10"/>
+        <text class="a-label" x="54" y="108">WHILE YOU CAN STILL ACT</text>
+        <path class="a-edge" d="M40 262h450" stroke-width="1.6"/>
+        <path class="a-soft" d="M40 262v9M74 262v9M108 262v9M142 262v9M176 262v9M210 262v9M244 262v9M278 262v9M312 262v9M346 262v9M380 262v9" stroke-width="1.4"/>
+        <g class="a-small" text-anchor="middle"><text x="40" y="290">JAN</text><text x="210" y="290">JUN</text><text x="380" y="290">DEC</text></g>
+        <g><circle class="a-gold-f" cx="108" cy="262" r="6"/><path class="a-gold-s" d="M108 256v-30" stroke-width="1.5"/>
+          <rect class="a-seal" x="52" y="196" width="112" height="30" rx="8" stroke-width="1.4"/><text class="a-text" x="108" y="216" text-anchor="middle">Salary review</text></g>
+        <g><circle class="a-gold-f" cx="210" cy="262" r="6"/><path class="a-gold-s" d="M210 256v-62" stroke-width="1.5"/>
+          <rect class="a-seal" x="152" y="164" width="116" height="30" rx="8" stroke-width="1.4"/><text class="a-text" x="210" y="184" text-anchor="middle">Projection</text></g>
+        <g><circle class="a-gold-f" cx="312" cy="262" r="6"/><path class="a-gold-s" d="M312 256v-94" stroke-width="1.5"/>
+          <rect class="a-seal" x="252" y="132" width="120" height="30" rx="8" stroke-width="1.4"/><text class="a-text" x="312" y="152" text-anchor="middle">Retirement</text></g>
+        <path class="a-gold-s" d="M380 128v158" stroke-width="2.6" stroke-dasharray="7 5"/>
+        <text class="a-strong" x="388" y="124">DEC 31</text>
+        <g transform="translate(416 196)">
+          <rect class="a-doc" width="78" height="96" rx="10" stroke-width="1.5"/>
+          <g class="a-row" stroke-width="4.5"><path d="M16 26h46"/><path d="M16 42h36"/><path d="M16 58h50"/></g>
+          <text class="a-small" x="39" y="118" text-anchor="middle">Return, April</text>
+        </g>
+        <text class="a-text" x="40" y="340" style="font-size:13px">Everything that changes the number happens to the left of the line.</text>
+      </svg>
     </div>
   </div>
 </section>
@@ -55,31 +86,53 @@
       <hr class="rule-gold">
     </div>
     <div class="grid grid--2" style="margin-top:38px">
-      <div class="scope">
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v16M7 20h10M12 6l6 2-3 5h6l-3-5M12 6 6 8l3 5H3l3-5"/></svg></div>
         <h3>Are you paying yourself the right way?</h3>
         <p>For an S corporation owner, the split between salary and distribution is the single biggest lever on your tax bill, and the one most likely to draw scrutiny if it is wrong. We run a documented reasonable compensation analysis so the number is defensible.</p>
       </div>
-      <div class="scope">
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 12h18"/></svg></div>
         <h3>Should you be an S corporation at all?</h3>
         <p>We model your business as a sole proprietorship against an S corporation on federal and state income tax, self-employment and payroll tax, the franchise tax and the pass-through entity elective tax, then show you the breakeven. Sometimes the answer is no.</p>
       </div>
-      <div class="scope">
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></div>
         <h3>Where is the year landing?</h3>
         <p>A quarterly projection means the April number is not a surprise, and your estimated payments are sized to reality instead of last year's return.</p>
       </div>
-      <div class="scope">
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 21V4M6 4h11l-2.2 3.5L17 11H6"/></svg></div>
         <h3>What are you leaving in the business?</h3>
         <p>Retirement plan design and contribution sizing, timed so the deduction lands in the year you need it.</p>
       </div>
-    </div>
-
-    <div class="narrow" style="margin-top:44px">
-      <div class="scope">
+      <div class="card card--span">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></div>
         <h3>Will the deduction survive a question?</h3>
         <p>The IRS does not take deductions on trust. For vehicle use, travel and similar expenses, section 274(d) requires records made at or near the time the expense occurs — a log kept through the year carries weight that one assembled afterward does not.</p>
         <p>Most owners know this and still do not have the records, because keeping them is nobody's job. We make it part of the monthly close, so the logs, the minutes and the backup are captured while the facts are current and the support is already there if anyone asks.</p>
       </div>
     </div>
+    <figure class="figure fig">
+<svg viewBox="0 0 860 380" role="img" aria-label="Two rising cost lines against profit. The sole proprietorship line starts lower and rises faster. The S corporation line starts higher because of payroll and filing costs, but rises more slowly. They cross at a breakeven point, after which the S corporation line is lower." fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text class="f-h" x="24" y="34">WHY WE MODEL IT RATHER THAN ASSUME IT</text>
+  <path class="f-line" d="M96 60v250h700" stroke-width="1.8" style="stroke:var(--muted);stroke-opacity:.5"/>
+  <text class="f-d" x="68" y="70" text-anchor="end">Total</text><text class="f-d" x="68" y="86" text-anchor="end">cost</text>
+  <text class="f-d" x="796" y="334" text-anchor="end">Profit &rarr;</text>
+  <g class="f-line" stroke-width="1.2"><path d="M96 120h700"/><path d="M96 180h700"/><path d="M96 240h700"/></g>
+  <path class="f-muted-s" d="M96 292 796 86" stroke-width="2.6"/>
+  <path class="f-navy-s" d="M96 232 796 150" stroke-width="2.6"/>
+  <circle class="f-white f-gold-s" cx="435" cy="192" r="8" stroke-width="2.6"/>
+  <path class="f-gold-s" d="M435 200v110" stroke-width="1.6" stroke-dasharray="5 5"/>
+  <text class="f-tb" x="435" y="332" text-anchor="middle" style="font-size:12.5px">breakeven</text>
+  <rect class="f-muted-s" x="138" y="96" width="18" height="4" rx="2" style="fill:var(--muted)"/>
+  <text class="f-t" x="166" y="104">Sole proprietorship</text>
+  <rect class="f-navy" x="138" y="126" width="18" height="4" rx="2"/>
+  <text class="f-t" x="166" y="134">S corporation</text>
+  <text class="f-d" x="96" y="364">Below the crossing, the election costs more than it returns. Above it, the gap widens.</text>
+</svg>
+<figcaption>Illustrative only &mdash; the shape of the question, not your numbers. Where your own lines cross<br>depends on your profit, your payroll, your state and your filings, which is what the model works out.</figcaption>
+</figure>
   </div>
 </section>
 
@@ -88,7 +141,7 @@
     <p class="eyebrow">Honest sizing</p>
     <h2>Planning pays for itself above a certain size.</h2>
     <p class="lede">Planning earns its fee when there is enough profit for the decisions to matter: an operating business with real net income, an owner taking money out of it, and a structure question worth asking.</p>
-    <p style="color:#C3CEDA">If your business is not there yet, we will say so and keep you on clean books and accurate filings until it is. Selling you a planning engagement that cannot pay for itself is a bad trade for both of us.</p>
+    <p>If your business is not there yet, we will say so and keep you on clean books and accurate filings until it is. Selling you a planning engagement that cannot pay for itself is a bad trade for both of us.</p>
   </div>
 </section>
 
@@ -116,6 +169,7 @@
           <li><a href="business.html">Business Services</a></li>
           <li><a href="personal.html">Personal Services</a></li>
           <li><a href="planning.html">Tax Planning</a></li>
+          <li><a href="automation.html">Automation</a></li>
         </ul>
       </div>
       <div>
@@ -134,5 +188,6 @@
   </div>
 </footer>
 
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

@@ -5,33 +5,64 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Business Services | Mintwood Tax Advisors</title>
 <meta name="description" content="Your accounting department, without building one. Clean books every month, every recurring filing handled, and CFO-level advisory when the decisions get big enough to need it.">
-<link rel="icon" href="assets/img/shield-navy.png">
+<link rel="icon" href="assets/img/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+<link rel="stylesheet" href="assets/css/brand.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="site-header__inner">
-    <a class="brand" href="index.html"><img src="assets/img/logo-navy.png" alt="Mintwood Tax Advisors"></a>
-    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('is-open')">&#9776;</button>
+    <a class="brand" href="index.html"><img src="assets/img/logo-color.png" alt="Mintwood Tax Advisors"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav" onclick="document.getElementById('nav').classList.toggle('is-open')">&#9776;</button>
     <nav class="nav" id="nav">
       <a href="business.html" class="is-active">Business</a>
       <a href="personal.html">Personal</a>
       <a href="planning.html">Tax Planning</a>
+      <a href="automation.html">Automation</a>
       <a href="tel:+12794001850" class="nav__phone">(279) 400-1850</a>
       <a class="btn btn--ghost" href="https://vincenziniaccounting.taxdome.com/login">Client Portal</a>
+      <a class="btn btn--gold" href="https://calendly.com/mintwoodtax/initial-client-consultation">Book a Consultation</a>
     </nav>
   </div>
 </header>
 
-<section class="hero hero--inner">
+<section class="hero hero--inner hero--split">
   <div class="wrap">
+    <div class="hero__text">
     <p class="eyebrow">For your business</p>
     <h1>Your accounting department, without building one.</h1>
     <p class="lede">Clean books every month, every recurring filing handled, and CFO-level advisory when the decisions get big enough to need it.</p>
     <div class="btn-row">
       <a class="btn btn--gold" href="https://calendly.com/mintwoodtax/initial-client-consultation">Book a Consultation</a>
       <a class="btn btn--ghost-light" href="#plans">See the plans</a>
+    </div>
+    </div>
+    <div class="art-wrap">
+      <svg class="art" viewBox="0 0 540 420" role="img" aria-label="A month closed on a calendar, beside a stack of completed filings." fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+        <g transform="translate(366 116) rotate(7)"><rect class="a-panel" width="150" height="196" rx="12" stroke-opacity=".55" stroke-width="1.5"/></g>
+        <g transform="translate(360 108) rotate(3)"><rect class="a-panel" width="150" height="196" rx="12" stroke-opacity=".75" stroke-width="1.5"/></g>
+        <g transform="translate(354 100)">
+          <rect class="a-doc" width="150" height="196" rx="12" stroke-width="1.6"/>
+          <g class="a-row" stroke-width="6"><path d="M22 36h92"/><path d="M22 58h108"/><path d="M22 80h70"/></g>
+          <path class="a-soft" d="M22 106h106" stroke-width="1.3"/>
+          <g class="a-row" stroke-width="5"><path d="M22 128h84"/><path d="M22 146h100"/></g>
+          <g transform="translate(96 142)"><circle class="a-seal" r="26" stroke-width="1.8"/><path class="a-gold-s" d="m-9 1 6 7 12-14" stroke-width="3"/></g>
+        </g>
+        <rect class="a-panel" x="26" y="62" width="306" height="296" rx="18" stroke-width="1.6"/>
+        <path class="a-soft" d="M26 110h306" stroke-width="1.4"/>
+        <circle class="a-gold-f" cx="50" cy="86" r="4"/><circle class="a-bar" cx="66" cy="86" r="4"/>
+        <text class="a-label" x="300" y="91" text-anchor="end">MONTH END</text>
+        <g class="a-small" text-anchor="middle"><text x="62" y="136">M</text><text x="114" y="136">T</text><text x="166" y="136">W</text><text x="218" y="136">T</text><text x="270" y="136">F</text></g>
+        <g class="a-soft" stroke-width="1.3" fill="rgba(255,255,255,.05)"><rect x="42" y="148" width="40" height="32" rx="7"/><rect x="94" y="148" width="40" height="32" rx="7"/><rect x="146" y="148" width="40" height="32" rx="7"/><rect x="198" y="148" width="40" height="32" rx="7"/><rect x="250" y="148" width="40" height="32" rx="7"/><rect x="42" y="190" width="40" height="32" rx="7"/><rect x="94" y="190" width="40" height="32" rx="7"/><rect x="146" y="190" width="40" height="32" rx="7"/><rect x="198" y="190" width="40" height="32" rx="7"/><rect x="250" y="190" width="40" height="32" rx="7"/><rect x="42" y="232" width="40" height="32" rx="7"/><rect x="94" y="232" width="40" height="32" rx="7"/><rect x="146" y="232" width="40" height="32" rx="7"/><rect x="198" y="232" width="40" height="32" rx="7"/><rect x="250" y="232" width="40" height="32" rx="7"/><rect x="42" y="274" width="40" height="32" rx="7"/><rect x="94" y="274" width="40" height="32" rx="7"/><rect x="146" y="274" width="40" height="32" rx="7"/></g>
+        <rect class="a-gold-chip" x="198" y="274" width="92" height="32" rx="7" stroke-width="1.6"/>
+        <path class="a-gold-s" d="m216 290 7 8 14-16" stroke-width="2.6"/>
+        <text class="a-label" x="244" y="295" style="font-size:11px;letter-spacing:1px">CLOSED</text>
+        <text class="a-text" x="42" y="336">Books closed, filings out, numbers current.</text>
+      </svg>
     </div>
   </div>
 </section>
@@ -66,7 +97,7 @@
 
     <div class="grid grid--3" style="margin-top:42px">
 
-      <div class="card">
+      <div class="card tier">
         <h3>Essentials</h3>
         <p class="card__for"><strong>Best for:</strong> businesses that need the books right, and nothing more yet.</p>
         <ul>
@@ -77,7 +108,7 @@
         </ul>
       </div>
 
-      <div class="card card--feature">
+      <div class="card tier card--feature">
         <h3>Complete</h3>
         <p class="card__for"><strong>Best for:</strong> operating businesses with employees and real filing obligations.</p>
         <ul>
@@ -90,7 +121,7 @@
         </ul>
       </div>
 
-      <div class="card">
+      <div class="card tier">
         <h3>Partner</h3>
         <p class="card__for"><strong>Best for:</strong> owners making decisions too big to make on instinct.</p>
         <ul>
@@ -116,19 +147,23 @@
       <p class="lede">What belongs in yours depends on the business. It gets scoped on the first call and priced before you commit.</p>
     </div>
     <div class="grid grid--2" style="margin-top:38px">
-      <div class="scope">
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H19v16H5.5A1.5 1.5 0 0 0 4 20.5z"/><path d="M4 17.5A1.5 1.5 0 0 1 5.5 16H19"/></svg></div>
         <h3>Accounting and bookkeeping</h3>
         <p>Transaction entry and categorization, reconciliations, month-end close, monthly statements, AR and AP, class and job costing, inventory, lender packages, year-end workpapers and 1099s.</p>
       </div>
-      <div class="scope">
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><path d="M3 19a6 6 0 0 1 12 0"/><path d="M16 5.2a3 3 0 0 1 0 5.6M17.5 19a6 6 0 0 0-1.6-4"/></svg></div>
         <h3>Payroll</h3>
         <p>Processing, reconciliation of earnings and deductions, payroll tax filing monitoring and notices, new-hire setup review, final pay, retirement plan contributions.</p>
       </div>
-      <div class="scope">
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.3 2.9 7.8 7 9.5 4.1-1.7 7-5.2 7-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg></div>
         <h3>Tax compliance</h3>
         <p>Entity returns, the owners' personal returns, sales and use tax, estimated payments, IRS and state notice response, Secretary of State filings, property tax support.</p>
       </div>
-      <div class="scope">
+      <div class="card">
+        <div class="card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V4M4 20h16"/><rect x="7.5" y="12" width="3" height="5" rx=".6"/><rect x="13" y="8" width="3" height="9" rx=".6"/><rect x="18" y="14" width="3" height="3" rx=".6"/></svg></div>
         <h3>Advisory and CFO</h3>
         <p>13-week cash flow forecasting, customized KPI dashboards, annual budget and budget-versus-actual, collections reporting, monthly advisory meetings, compensation and classification review.</p>
       </div>
@@ -143,7 +178,7 @@
       <h2>What working together actually looks like.</h2>
       <hr class="rule-gold">
     </div>
-    <div class="narrow" style="margin-top:36px">
+    <div class="steps">
       <div class="step">
         <div class="step__n">01</div>
         <div>
@@ -173,6 +208,17 @@
         </div>
       </div>
     </div>
+    <figure class="figure fig">
+<svg viewBox="0 0 960 250" role="img" aria-label="Twelve months, each closed on schedule, with quarterly filings marked at March, June, September and December, and the entity return following the year end." fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text class="f-h" x="24" y="56">THE YEAR, MANAGED</text>
+  <text class="f-t" x="24" y="130">Books closed</text><text class="f-t" x="24" y="196">Filings</text>
+  <path class="f-line" d="M132 112h812" stroke-width="2"/>
+  <rect class="f-ok" x="132" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m148 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="160" y="152" text-anchor="middle">JAN</text><rect class="f-ok" x="200" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m216 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="228" y="152" text-anchor="middle">FEB</text><rect class="f-ok" x="268" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m284 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="296" y="152" text-anchor="middle">MAR</text><rect class="f-ok" x="336" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m352 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="364" y="152" text-anchor="middle">APR</text><rect class="f-ok" x="404" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m420 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="432" y="152" text-anchor="middle">MAY</text><rect class="f-ok" x="472" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m488 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="500" y="152" text-anchor="middle">JUN</text><rect class="f-ok" x="540" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m556 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="568" y="152" text-anchor="middle">JUL</text><rect class="f-ok" x="608" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m624 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="636" y="152" text-anchor="middle">AUG</text><rect class="f-ok" x="676" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m692 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="704" y="152" text-anchor="middle">SEP</text><rect class="f-ok" x="744" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m760 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="772" y="152" text-anchor="middle">OCT</text><rect class="f-ok" x="812" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m828 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="840" y="152" text-anchor="middle">NOV</text><rect class="f-ok" x="880" y="92" width="56" height="40" rx="9" stroke-width="1.4"/><path class="f-check" d="m896 113 5 6 11-13" stroke-width="2.2"/><text class="f-m" x="908" y="152" text-anchor="middle">DEC</text>
+  <path class="f-gold-s" d="M296 160v18" stroke-width="1.5"/><circle class="f-gold-chip" cx="296" cy="190" r="8" stroke-width="1.6"/><text class="f-q" x="296" y="194" text-anchor="middle">Q1</text><path class="f-gold-s" d="M500 160v18" stroke-width="1.5"/><circle class="f-gold-chip" cx="500" cy="190" r="8" stroke-width="1.6"/><text class="f-q" x="500" y="194" text-anchor="middle">Q2</text><path class="f-gold-s" d="M704 160v18" stroke-width="1.5"/><circle class="f-gold-chip" cx="704" cy="190" r="8" stroke-width="1.6"/><text class="f-q" x="704" y="194" text-anchor="middle">Q3</text><path class="f-gold-s" d="M908 160v18" stroke-width="1.5"/><circle class="f-gold-chip" cx="908" cy="190" r="8" stroke-width="1.6"/><text class="f-q" x="908" y="194" text-anchor="middle">Q4</text>
+  <text class="f-d" x="132" y="228">Nothing is reconstructed in March, because nothing was left open.</text>
+</svg>
+<figcaption>Every month closed on a schedule, every recurring filing handled before it is due.</figcaption>
+</figure>
   </div>
 </section>
 
@@ -200,6 +246,7 @@
           <li><a href="business.html">Business Services</a></li>
           <li><a href="personal.html">Personal Services</a></li>
           <li><a href="planning.html">Tax Planning</a></li>
+          <li><a href="automation.html">Automation</a></li>
         </ul>
       </div>
       <div>
@@ -218,5 +265,6 @@
   </div>
 </footer>
 
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>

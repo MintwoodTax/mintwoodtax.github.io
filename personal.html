@@ -5,33 +5,61 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Personal Services | Mintwood Tax Advisors</title>
 <meta name="description" content="Three levels, from filed to fully planned. Personal tax return preparation, planning and representation as a monthly subscription.">
-<link rel="icon" href="assets/img/shield-navy.png">
+<link rel="icon" href="assets/img/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+<link rel="stylesheet" href="assets/css/brand.css">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="site-header__inner">
-    <a class="brand" href="index.html"><img src="assets/img/logo-navy.png" alt="Mintwood Tax Advisors"></a>
-    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('is-open')">&#9776;</button>
+    <a class="brand" href="index.html"><img src="assets/img/logo-color.png" alt="Mintwood Tax Advisors"></a>
+    <button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="nav" onclick="document.getElementById('nav').classList.toggle('is-open')">&#9776;</button>
     <nav class="nav" id="nav">
       <a href="business.html">Business</a>
       <a href="personal.html" class="is-active">Personal</a>
       <a href="planning.html">Tax Planning</a>
+      <a href="automation.html">Automation</a>
       <a href="tel:+12794001850" class="nav__phone">(279) 400-1850</a>
       <a class="btn btn--ghost" href="https://vincenziniaccounting.taxdome.com/login">Client Portal</a>
+      <a class="btn btn--gold" href="https://calendly.com/mintwoodtax/initial-client-consultation">Book a Consultation</a>
     </nav>
   </div>
 </header>
 
-<section class="hero hero--inner">
+<section class="hero hero--inner hero--split">
   <div class="wrap">
+    <div class="hero__text">
     <p class="eyebrow">For your personal taxes</p>
     <h1>Three levels, from filed to fully planned.</h1>
     <p class="lede">A return is the end of a year's decisions, not the start. These plans move you from filing on time to knowing the number before the year closes.</p>
     <div class="btn-row">
       <a class="btn btn--gold" href="https://calendly.com/mintwoodtax/initial-client-consultation">Book a Consultation</a>
       <a class="btn btn--ghost-light" href="#plans">See the plans</a>
+    </div>
+    </div>
+    <div class="art-wrap">
+      <svg class="art" viewBox="0 0 540 420" role="img" aria-label="Three stacked service levels, the deepest one in front, listing what it includes." fill="none" stroke-linecap="round" stroke-linejoin="round">
+
+        <rect class="a-panel" x="46" y="54" width="300" height="200" rx="16" stroke-opacity=".6" stroke-width="1.5"/>
+        <text class="a-small" x="70" y="86" style="font-weight:700;font-size:14px">Filing</text>
+        <rect class="a-doc" x="96" y="112" width="300" height="200" rx="16" stroke-opacity=".75" stroke-width="1.5"/>
+        <text class="a-text" x="120" y="144" style="font-weight:700;font-size:14px">Planning</text>
+        <rect class="a-doc a-gold-s" x="146" y="170" width="316" height="206" rx="16" stroke-width="1.8"/>
+        <text class="a-strong" x="172" y="204" style="font-size:15.5px">Advisory</text>
+        <path class="a-gold-s" d="M172 218h264" stroke-opacity=".6" stroke-width="1.3"/>
+        <g class="a-gold-s" stroke-width="2.4">
+          <path d="m174 240 5 6 10-12"/><path d="m174 274 5 6 10-12"/><path d="m174 308 5 6 10-12"/><path d="m174 342 5 6 10-12"/>
+        </g>
+        <g class="a-text" style="font-size:13px">
+          <text x="202" y="246">Projections through the year</text>
+          <text x="202" y="280">Estimates sized to reality</text>
+          <text x="202" y="314">Retirement and entity strategy</text>
+          <text x="202" y="348">Representation before the IRS</text>
+        </g>
+      </svg>
     </div>
   </div>
 </section>
@@ -47,7 +75,7 @@
 
     <div class="grid grid--3" style="margin-top:42px">
 
-      <div class="card">
+      <div class="card tier">
         <h3>Filing</h3>
         <p class="card__for"><strong>Best for:</strong> a straightforward return, done right and on time.</p>
         <ul>
@@ -58,7 +86,7 @@
         </ul>
       </div>
 
-      <div class="card card--feature">
+      <div class="card tier card--feature">
         <h3>Planning</h3>
         <p class="card__for"><strong>Best for:</strong> income that moves with the year.</p>
         <ul>
@@ -70,7 +98,7 @@
         </ul>
       </div>
 
-      <div class="card">
+      <div class="card tier">
         <h3>Advisory</h3>
         <p class="card__for"><strong>Best for:</strong> complex positions and decisions with real tax consequences.</p>
         <ul>
@@ -87,11 +115,40 @@
 </section>
 
 <section class="section section--navy">
-  <div class="wrap narrow">
+  <div class="wrap">
+    <div class="narrow">
     <p class="eyebrow">Why a subscription</p>
     <h2>Filing reports the past. Planning changes it.</h2>
     <p class="lede">By the time a return is prepared, every decision that affected it has already been made. The preparer can only measure the outcome.</p>
-    <p style="color:#C3CEDA">A subscription moves the work forward in the year: projections while there are still months left, estimates sized to reality instead of last year's return, and a conversation before the decision rather than after it.</p>
+    <p>A subscription moves the work forward in the year: projections while there are still months left, estimates sized to reality instead of last year's return, and a conversation before the decision rather than after it.</p>
+    </div>
+    <figure class="figure fig">
+<svg viewBox="0 0 960 300" role="img" aria-label="Two tracks across one year. Filing only has a single event, the return in April. With planning there are estimates each quarter, a mid-year projection, and a year-end projection before December, with the return as the last step." fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g class="f-m" text-anchor="middle"><text x="196" y="40">JAN</text><text x="258" y="40">FEB</text><text x="320" y="40">MAR</text><text x="382" y="40">APR</text><text x="444" y="40">MAY</text><text x="506" y="40">JUN</text><text x="568" y="40">JUL</text><text x="630" y="40">AUG</text><text x="692" y="40">SEP</text><text x="754" y="40">OCT</text><text x="816" y="40">NOV</text><text x="878" y="40">DEC</text></g>
+  <text class="f-tb" x="24" y="96">Filing only</text>
+  <path class="f-rule-w" d="M196 110h686" stroke-width="10"/>
+  <circle class="f-box f-muted-s" cx="382" cy="110" r="11" stroke-width="2"/>
+  <text class="f-d" x="382" y="142" text-anchor="middle">Return filed</text>
+  <text class="f-d" x="442" y="90">every decision already made</text>
+  <text class="f-tb" x="24" y="212">With planning</text>
+  <path class="f-rule-w" d="M196 226h686" stroke-width="10"/>
+  <g stroke-width="2">
+    <circle class="f-white f-navy-s" cx="196" cy="226" r="9"/><circle class="f-white f-navy-s" cx="382" cy="226" r="9"/>
+    <circle class="f-gold-chip" cx="506" cy="226" r="11" stroke-width="2.2"/>
+    <circle class="f-white f-navy-s" cx="692" cy="226" r="9"/>
+    <circle class="f-gold-chip" cx="816" cy="226" r="11" stroke-width="2.2"/>
+  </g>
+  <g class="f-t" text-anchor="middle" style="font-size:11.5px">
+    <text x="196" y="258">Estimate</text><text x="382" y="258">Estimate</text>
+    <text x="506" y="258">Mid-year</text><text x="506" y="272">projection</text>
+    <text x="692" y="258">Estimate</text>
+    <text x="816" y="258">Year-end</text><text x="816" y="272">projection</text>
+  </g>
+  <path class="f-navy-s" d="M846 226h40" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <text class="f-d" x="862" y="210" style="font-size:11.5px">then the return</text>
+</svg>
+<figcaption>The same twelve months. The difference is how many of them you get to use.</figcaption>
+</figure>
   </div>
 </section>
 
@@ -102,7 +159,7 @@
       <h2>What a year with us looks like.</h2>
       <hr class="rule-gold">
     </div>
-    <div class="narrow" style="margin-top:36px">
+    <div class="steps">
       <div class="step">
         <div class="step__n">01</div>
         <div>
@@ -159,6 +216,7 @@
           <li><a href="business.html">Business Services</a></li>
           <li><a href="personal.html">Personal Services</a></li>
           <li><a href="planning.html">Tax Planning</a></li>
+          <li><a href="automation.html">Automation</a></li>
         </ul>
       </div>
       <div>
@@ -177,5 +235,6 @@
   </div>
 </footer>
 
+<script src="assets/js/site.js" defer></script>
 </body>
 </html>
