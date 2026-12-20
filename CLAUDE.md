@@ -169,7 +169,7 @@ repo root, so the output directory is left blank.
 | `mintwoodtax.github.io` | **Off.** GitHub Pages was unpublished and its source set to None on 19 December 2026, so the site is not duplicated. Do not turn it back on. |
 
 Cloudflare serves pages without `.html` (`/automation.html` redirects to `/automation`). The links in
-the pages still use `.html`, and they work.
+the pages still use `.html`, and they work. `sitemap.xml` lists the clean addresses (no `.html`), because those are the ones that return 200 without a redirect.
 
 To change hosting, use the Cloudflare dashboard: Workers & Pages, then `mintwoodtax`.
 
