@@ -125,8 +125,8 @@ recolour, shadow or outline; never set the colour lockup on gold or green (use t
 lockup past about 900px wide, do not upscale, and do not rebuild the wordmark as CSS text. If a
 larger asset is needed, stop and ask.
 
-**Tagline:** "Your partner in business, accounting, and tax strategy." Home hero only — not the
-header, footer or any other page.
+**Tagline:** "Your partner in business, accounting, and tax strategy." Used above the home hero
+headline and in the footer of every page. Not in the header.
 
 The full brand kit (guide and source files) is kept locally in `brand/`, which is git-ignored so
 it cannot be committed by accident.
