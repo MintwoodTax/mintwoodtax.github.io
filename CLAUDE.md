@@ -52,10 +52,10 @@ Five pages. No about page, no contact page, no blog, no testimonials.
 | File | Page | Structure |
 |---|---|---|
 | `index.html` | Home | Hero (brand tagline) → three route cards → About with practice card → Systems band → CTA |
-| `business.html` | Business Services | Hero with art → "Is this you?" → plans → scope → how it works with year timeline → CTA |
+| `business.html` | Business Services | Hero with art → "Is this you?" → plans → scope → how it works → CTA |
 | `personal.html` | Personal Services | Hero with art → plans → why a subscription with two-track figure → how it works → CTA |
-| `planning.html` | Tax Planning | Hero with art → the difference → what it covers with breakeven figure → honest sizing → CTA |
-| `automation.html` | Systems and Automation | Hero with art → why inside an accounting firm with before/after figure → symptoms → what we build → security → how it works → honest sizing → CTA |
+| `planning.html` | Tax Planning | Hero with art → the difference → what it covers → honest sizing → CTA |
+| `automation.html` | Systems and Automation | Hero with art → why inside an accounting firm with before/after figure → symptoms → what we build → how it works → CTA |
 
 Adding a page means updating: the page itself, the header nav in every page, the footer links in
 every page, and `sitemap.xml`.
