@@ -1,7 +1,11 @@
 # Mintwood Tax Advisors — Website Repo
 
-This repo is the public website for Mintwood Tax Advisors, served at **mintwoodtax.com**.
-Static HTML and CSS. No build step, no framework, no JavaScript beyond the mobile nav toggle.
+This repo is the public website for Mintwood Tax Advisors, to be served at **mintwoodtax.com**.
+Static HTML and CSS. No build step, no framework. The only JavaScript is `assets/js/site.js`
+(mobile menu state and the scroll-in effect).
+
+*Last reconciled with the working copy: 19 December 2026. Where this file and an older Cowork
+copy disagree, this one is current.*
 
 ---
 
@@ -17,7 +21,8 @@ The firm's working files live in `C:\Users\TravisVincenzini\Claude Hub\` and are
 **not** connected to sessions in this repo. Do not reach outside this folder for context. If a
 task seems to need something from Claude Hub, say so and stop rather than going to get it.
 
-Before any commit, this must return nothing:
+Before any commit, this must return nothing in the site files (it will also match the two
+lines of this file that quote the rule; that is expected):
 
 ```bash
 grep -rinE "mailto:|@mintwoodtax|@tmvaccounting" .
@@ -34,77 +39,115 @@ These were settled over six weeks of iteration. Do not relitigate them in passin
 | **No email address, anywhere** | Not in text, not as a `mailto:`, not in the footer. Prospects reach the firm two ways only: the phone number or the scheduling link. Non-negotiable. |
 | **No prices on the site** | Tiers are named and described. No dollar figures, no "starting at." |
 | **No contact page, no contact form** | Every path ends at Book a Consultation or the phone. |
-| **Mintwood is named alone** | Vincenzini Accounting does not appear on the public site. |
+| **Mintwood is named alone** | Vincenzini Accounting does not appear on the public site. **One interim exception:** the Client Portal links point at the Vincenzini TaxDome login until the Mintwood portal is ready (see Placeholder links). The link text says only "Client Portal." |
 | **Tier names are fixed** | Business: **Essentials / Complete / Partner**. Personal: **Filing / Planning / Advisory**. These match the firm's internal config — do not rename, abbreviate or invent new ones. |
-| **The copy is the asset** | Every word came from six weeks of iteration on the prior site. Edit it when asked. Never regenerate a page wholesale "to improve it." |
+| **The copy is the asset** | Every word came from six weeks of iteration. Edit it when asked. Never regenerate a page wholesale "to improve it." |
 
 ---
 
 ## Page set
 
-Four pages. No about page, no contact page, no blog, no testimonials.
+Five pages. No about page, no contact page, no blog, no testimonials.
 
 | File | Page | Structure |
 |---|---|---|
-| `index.html` | Home | Hero → three route cards → About → CTA |
-| `business.html` | Business Services | Hero → plans → scope → how it works → CTA |
-| `personal.html` | Personal Services | Same structure |
-| `planning.html` | Tax Planning | Same structure |
+| `index.html` | Home | Hero (brand tagline) → three route cards → About with practice card → Systems band → CTA |
+| `business.html` | Business Services | Hero with art → "Is this you?" → plans → scope → how it works with year timeline → CTA |
+| `personal.html` | Personal Services | Hero with art → plans → why a subscription with two-track figure → how it works → CTA |
+| `planning.html` | Tax Planning | Hero with art → the difference → what it covers with breakeven figure → honest sizing → CTA |
+| `automation.html` | Systems and Automation | Hero with art → why inside an accounting firm with before/after figure → symptoms → what we build → security → how it works → honest sizing → CTA |
 
-Adding a page means updating: the page itself, the header nav in all four files, the footer
-links in all four files, and `sitemap.xml`.
+Adding a page means updating: the page itself, the header nav in every page, the footer links in
+every page, and `sitemap.xml`.
+
+**Automation page copy:** adapted from the firm's earlier site, with the firm name, the
+"thirty minutes, no charge" notes and the "send a question" link removed. It has not had the
+line-by-line review the other four pages have had.
+
+**Deliberately left off, from the earlier site's design:** the credentials strip under the home
+hero, the "Most common" badge on the featured plan, the About page, and the Send-a-question page.
+
+---
+
+## How the site is built
+
+The design follows the firm's earlier site (layout, cards with icons, timeline steps, hero and
+figure artwork, footer, scroll-in motion) recoloured and re-typeset with the Mintwood brand.
+
+| File | Holds |
+|---|---|
+| `assets/css/brand.css` | **Every brand value** — colours and fonts — and the contrast notes. Loaded first. The only place a hex code or a font name may appear. |
+| `assets/css/style.css` | Layout and components. Uses the brand variables only. No hex codes. |
+| `assets/js/site.js` | Menu state and the scroll-in effect. Does nothing if the visitor prefers reduced motion. |
+| `assets/img/` | Logo, mark and favicon files (below) |
+
+Artwork is inline SVG coloured through classes in `style.css` (`a-*` on navy, `f-*` on white), so
+it follows the brand variables.
 
 ---
 
 ## Brand
 
-All colors are CSS custom properties in `assets/css/style.css`, in `:root`. Change them there
-and nowhere else — no page should carry a hard-coded color.
+Adopted 19 December 2026. **No designer is being engaged — this artwork is final.** The brand
+guide is `Mintwood_Brand_Guide.md` in Claude Hub; `brand.css` is generated from it. Change the
+guide first, then `brand.css`.
 
 | Variable | Value | Use |
 |---|---|---|
-| `--navy` | `#021D31` | Primary, headers, dark bands |
-| `--gold` | `#BE9650` | Accents, primary buttons, rules |
-| `--gold-deep` | `#9C7836` | Hover states |
-| `--green` | `#3A5736` | Secondary accent |
+| `--navy` | `#021D31` | Headings, nav, links, dark bands |
+| `--navy-soft` | `#0B2C45` | Supporting navy where two dark areas meet |
+| `--gold` | `#BE9650` | Rules, bars, fills, buttons. **Never type** |
+| `--gold-deep` | `#9C7836` | Eyebrow labels; the only gold allowed as text |
+| `--green` | `#3A5736` | Growth, favourable, confirmation (the check marks) |
+| `--body-text` · `--muted` · `--rule` · `--tint` | neutrals | Body copy, captions, borders, section backgrounds |
+| `--urgent` | `#B3261E` | Reserved for errors and hard deadlines. Not used on the site yet |
 
-**These are sampled from a draft AI-generated logo and are placeholders.** A designer is
-expected to replace them. When that happens, change the four values here and drop the new image
-files into `assets/img/` using the same filenames — no HTML needs to change.
+**Gold is a fill or a bar, never type.** A gold button carries navy text. Never put green on navy.
 
-| Image | Used on |
+**Type:** Palatino Linotype → Palatino → Book Antiqua → Georgia for everything readable; Segoe UI
+(sans) for small labels, buttons and navigation only. No web font is being bought — that is a
+decision. It matches the firm's letters and reports. Do not add a Google Font.
+
+**Images in `assets/img/`**
+
+| File | Used on |
 |---|---|
-| `logo-navy.png` | Header, all pages — horizontal lockup |
-| `logo-white.png` | Footer, all pages — reversed |
-| `mark-watermark.png` | Home hero background, bled off the right edge |
-| `shield-navy.png` | Favicon |
-| `shield-color.png` | Unused, kept for the designer |
+| `logo-color.png` | Header, all pages |
+| `logo-white.png` | Footer, all pages |
+| `mark-watermark.png` | Home hero, bled off the right edge |
+| `favicon.ico`, `favicon-32.png`, `favicon-180.png` | Tab icon and Apple touch icon (linked on every page) |
+| `favicon-192.png`, `favicon-512.png` | Web-app manifest sizes; not linked yet |
+| `logo-stacked-color.png`, `mark-color.png`, `mark-white.png` | Unused. For social previews and small spaces |
 
-**Typography is `Cambria, Georgia, serif` and Travis does not like it.** It is a placeholder
-chosen because it loads from nowhere. The real face comes from the designer as a web font. Do
-not substitute a different system font to "improve" it — raise it instead.
+**Logo rules:** clear space of one cap-height of the M on all sides; never stretch, rotate,
+recolour, shadow or outline; never set the colour lockup on gold or green (use the white one).
+**There is no vector master** and the wordmark's typeface is unidentified, so do not scale the
+lockup past about 900px wide, do not upscale, and do not rebuild the wordmark as CSS text. If a
+larger asset is needed, stop and ask.
 
----
+**Tagline:** "Your partner in business, accounting, and tax strategy." Home hero only — not the
+header, footer or any other page.
 
-## Known gaps — do not treat as finished
-
-1. **Typography** — placeholder, see above.
-2. **No motion anywhere** — no scroll reveals, no transitions beyond button hovers. The prior
-   site had more life. Open for the designer.
-3. **Visual treatment** — layout and card rhythm were built from scratch rather than matched to
-   what was already working on the prior site.
-
-So: **the words are settled, the structure is settled, the brand is not, the visual execution is
-open.**
+The full brand kit (guide and source files) is kept locally in `brand/`, which is git-ignored so
+it cannot be committed by accident.
 
 ---
 
-## Placeholder links — must be swapped before the domain is attached
+## Known gaps
 
-| Placeholder | Count | Replace with |
-|---|---|---|
-| `https://calendly.com/mintwood/consultation` | 11 | The real Calendly consultation link |
-| `https://mintwood.taxdome.com` | 8 | The real Mintwood TaxDome portal subdomain |
+1. **No vector logo master** — see above. A vector version would allow larger uses.
+2. **Mintwood TaxDome portal** — not set up yet (see below).
+3. **Automation page copy** — adapted, not yet reviewed line by line.
+4. **Web-app manifest** — the 192 and 512 favicons exist but no manifest links them.
+
+---
+
+## Placeholder links
+
+| Link | Status |
+|---|---|
+| Scheduling | **Done.** Every Book a Consultation button goes to `https://calendly.com/mintwoodtax/initial-client-consultation` (nav, hero, closing call-to-action and footer on all five pages). That event is set to unlisted in Calendly; the direct link works. If the Calendly profile name changes again, every one of these links must be updated. |
+| Client Portal | **Interim.** All Client Portal links go to `https://vincenziniaccounting.taxdome.com/login`. Replace with the Mintwood TaxDome login when it exists. Search for `taxdome` to find every one. |
 
 **Phone is real and confirmed:** (279) 400-1850 / `tel:+12794001850`. The old Vincenzini number
 (916) 817-7607 must never appear.
@@ -113,21 +156,23 @@ open.**
 
 ## Hosting
 
-**Cloudflare Pages**, deploying from this repo. Push to `main` and Cloudflare rebuilds and
-publishes automatically, roughly 30 seconds.
+**Currently:** GitHub Pages serves this repo, so every push to `main` publishes at
+`mintwoodtax.github.io`.
 
-DNS for mintwoodtax.com is managed at Cloudflare.
+**Planned:** Cloudflare Pages deploying from this repo (push to `main`, rebuilds in about 30
+seconds), with DNS for mintwoodtax.com at Cloudflare. Serving is from the repo root —
+`index.html` sits at the top level, not in a subfolder.
 
-Serving is from the repo root — `index.html` sits at the top level, not in a subfolder.
-
-⚠️ **GitHub Pages is also enabled on this repo and must be turned off** once Cloudflare is
-serving. Two live copies of the same site at different URLs is duplicate content, and search
-engines will pick one at random.
+⚠️ Once Cloudflare is serving, **turn GitHub Pages off**. Two live copies of the same site at
+different URLs is duplicate content, and search engines will pick one at random.
 
 ---
 
 ## Working style
 
+- **Draft first, always.** Make the change locally, build a draft (the HTML pages, or a PDF)
+  and send it to Travis. **Nothing is committed or pushed until he approves the draft.** A push to
+  `main` publishes.
 - **Show the change before making it.** Travis reviews, then approves.
 - **One concern per commit** with a plain-English message. "Fix sitemap URLs," not "updates."
 - **Never regenerate a whole page** to make a small edit. Edit the lines that change.
@@ -140,12 +185,12 @@ engines will pick one at random.
 
 ## Pre-launch checklist
 
-- [ ] Designer logo files in `assets/img/`, same filenames
-- [ ] Brand colors updated in `style.css` `:root`
-- [ ] All 11 Calendly links swapped
-- [ ] All 8 TaxDome links swapped
+- [x] Brand logo files, colours and type applied (`brand.css`, `assets/img/`)
+- [x] All Calendly links swapped for the real link
+- [x] No-email grep clean in the site files
+- [ ] Mintwood TaxDome portal set up and the Client Portal links swapped
+- [ ] Automation page copy reviewed
 - [ ] Phone (279) 400-1850 dialed and verified
-- [ ] No-email grep returns nothing
 - [ ] Every page read once on a phone
 - [ ] GitHub Pages disabled on this repo
 - [ ] `mintwoodtax.com` + `www` attached in Cloudflare Pages
