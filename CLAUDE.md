@@ -156,15 +156,21 @@ it cannot be committed by accident.
 
 ## Hosting
 
-**Currently:** GitHub Pages serves this repo, so every push to `main` publishes at
-`mintwoodtax.github.io`.
+**Live on Cloudflare Pages** (project `mintwoodtax`), connected to this repo's `main` branch. A push
+to `main` rebuilds and publishes in about 30 seconds, with no build step. `index.html` sits at the
+repo root, so the output directory is left blank.
 
-**Planned:** Cloudflare Pages deploying from this repo (push to `main`, rebuilds in about 30
-seconds), with DNS for mintwoodtax.com at Cloudflare. Serving is from the repo root —
-`index.html` sits at the top level, not in a subfolder.
+| Address | Status |
+|---|---|
+| `https://mintwoodtax.com` | Live. DNS is at Cloudflare. |
+| `https://www.mintwoodtax.com` | Live. |
+| `mintwoodtax.pages.dev` | Cloudflare's own address for the same site. Also live. |
+| `mintwoodtax.github.io` | **Off.** GitHub Pages was unpublished and its source set to None on 19 December 2026, so the site is not duplicated. Do not turn it back on. |
 
-⚠️ Once Cloudflare is serving, **turn GitHub Pages off**. Two live copies of the same site at
-different URLs is duplicate content, and search engines will pick one at random.
+Cloudflare serves pages without `.html` (`/automation.html` redirects to `/automation`). The links in
+the pages still use `.html`, and they work.
+
+To change hosting, use the Cloudflare dashboard: Workers & Pages, then `mintwoodtax`.
 
 ---
 
@@ -192,6 +198,6 @@ different URLs is duplicate content, and search engines will pick one at random.
 - [ ] Automation page copy reviewed
 - [ ] Phone (279) 400-1850 dialed and verified
 - [ ] Every page read once on a phone
-- [ ] GitHub Pages disabled on this repo
-- [ ] `mintwoodtax.com` + `www` attached in Cloudflare Pages
+- [x] GitHub Pages disabled on this repo
+- [x] `mintwoodtax.com` + `www` attached in Cloudflare Pages
 - [ ] `sitemap.xml` submitted in Google Search Console
