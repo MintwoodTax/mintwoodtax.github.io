@@ -47,14 +47,15 @@ These were settled over six weeks of iteration. Do not relitigate them in passin
 
 ## Page set
 
-Five pages. No about page, no contact page, no blog, no testimonials.
+Six pages. No contact page, no blog, no testimonials. The About page is linked from the footer only, not the header menu.
 
 | File | Page | Structure |
 |---|---|---|
-| `index.html` | Home | Hero (brand tagline) → three route cards → About with practice card → Systems band → CTA |
+| `index.html` | Home | Hero (brand tagline as headline) → three route cards → About-the-firm section with practice card → Systems band → CTA |
 | `business.html` | Business Services | Hero with art → "Is this you?" → plans → scope → how it works → CTA |
 | `personal.html` | Personal Services | Hero with art → plans → why a subscription with two-track figure → how it works → CTA |
 | `planning.html` | Tax Planning | Hero with art → the difference → what it covers → honest sizing → CTA |
+| `about.html` | About (footer link only) | Hero → what we do → who we serve (three cards) → how we work with expectations card → CTA |
 | `automation.html` | Systems and Automation | Hero with art → why inside an accounting firm with before/after figure → symptoms → what we build → how it works → CTA |
 
 Adding a page means updating: the page itself, the header nav in every page, the footer links in
@@ -65,7 +66,7 @@ every page, and `sitemap.xml`.
 line-by-line review the other four pages have had.
 
 **Deliberately left off, from the earlier site's design:** the credentials strip under the home
-hero, the "Most common" badge on the featured plan, the About page, and the Send-a-question page.
+hero, the "Most common" badge on the featured plan, and the Send-a-question page.
 
 ---
 
@@ -125,8 +126,8 @@ recolour, shadow or outline; never set the colour lockup on gold or green (use t
 lockup past about 900px wide, do not upscale, and do not rebuild the wordmark as CSS text. If a
 larger asset is needed, stop and ask.
 
-**Tagline:** "Your partner in business, accounting, and tax strategy." Used above the home hero
-headline and in the footer of every page. Not in the header.
+**Tagline:** "Your partner in business, accounting, and tax strategy." Used as the home page headline
+and in the footer of every page. Not in the header.
 
 The full brand kit (guide and source files) is kept locally in `brand/`, which is git-ignored so
 it cannot be committed by accident.
@@ -146,7 +147,7 @@ it cannot be committed by accident.
 
 | Link | Status |
 |---|---|
-| Scheduling | **Done.** Every Book a Consultation button goes to `https://calendly.com/mintwoodtax/initial-client-consultation` (nav, hero, closing call-to-action and footer on all five pages). That event is set to unlisted in Calendly; the direct link works. If the Calendly profile name changes again, every one of these links must be updated. |
+| Scheduling | **Done.** Every Book a Consultation button goes to `https://calendly.com/mintwoodtax/initial-client-consultation` (nav, hero, closing call-to-action and footer on all six pages). That event is set to unlisted in Calendly; the direct link works. If the Calendly profile name changes again, every one of these links must be updated. |
 | Client Portal | **Interim.** All Client Portal links go to `https://vincenziniaccounting.taxdome.com/login`. Replace with the Mintwood TaxDome login when it exists. Search for `taxdome` to find every one. |
 
 **Phone is real and confirmed:** (279) 400-1850 / `tel:+12794001850`. The old Vincenzini number
