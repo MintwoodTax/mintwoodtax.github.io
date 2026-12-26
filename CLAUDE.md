@@ -39,7 +39,7 @@ These were settled over six weeks of iteration. Do not relitigate them in passin
 | **No email address, anywhere** | Not in text, not as a `mailto:`, not in the footer. Prospects reach the firm two ways only: the phone number or the scheduling link. Non-negotiable. |
 | **No prices on the site** | Tiers are named and described. No dollar figures, no "starting at." |
 | **No contact page, no contact form** | Every path ends at Book a Consultation or the phone. |
-| **Mintwood is named alone** | Vincenzini Accounting does not appear on the public site. **One interim exception:** the Client Portal links point at the Vincenzini TaxDome login until the Mintwood portal is ready (see Placeholder links). The link text says only "Client Portal." |
+| **Mintwood is named alone** | Vincenzini Accounting does not appear on the public site. The Client Portal link text says only "Client Portal." |
 | **Tier names are fixed** | Business: **Essentials / Complete / Partner**. Personal: **Filing / Planning / Advisory**. These match the firm's internal config — do not rename, abbreviate or invent new ones. |
 | **The copy is the asset** | Every word came from six weeks of iteration. Edit it when asked. Never regenerate a page wholesale "to improve it." |
 
@@ -137,9 +137,8 @@ it cannot be committed by accident.
 ## Known gaps
 
 1. **No vector logo master** — see above. A vector version would allow larger uses.
-2. **Mintwood TaxDome portal** — not set up yet (see below).
-3. **Automation page copy** — adapted, not yet reviewed line by line.
-4. **Web-app manifest** — the 192 and 512 favicons exist but no manifest links them.
+2. **Automation page copy** — adapted, not yet reviewed line by line.
+3. **Web-app manifest** — the 192 and 512 favicons exist but no manifest links them.
 
 ---
 
@@ -148,7 +147,7 @@ it cannot be committed by accident.
 | Link | Status |
 |---|---|
 | Scheduling | **Done.** Every Book a Consultation button goes to `https://calendly.com/mintwoodtax/initial-client-consultation` (nav, hero, closing call-to-action and footer on all six pages). That event is set to unlisted in Calendly; the direct link works. If the Calendly profile name changes again, every one of these links must be updated. |
-| Client Portal | **Interim.** All Client Portal links go to `https://vincenziniaccounting.taxdome.com/login`. Replace with the Mintwood TaxDome login when it exists. Search for `taxdome` to find every one. |
+| Client Portal | **Done.** All Client Portal links go to `https://portal.mintwoodtax.com` (header and footer on all six pages). |
 
 **Phone is real and confirmed:** (279) 400-1850 / `tel:+12794001850`. The old Vincenzini number
 (916) 817-7607 must never appear.
@@ -195,7 +194,7 @@ To change hosting, use the Cloudflare dashboard: Workers & Pages, then `mintwood
 - [x] Brand logo files, colours and type applied (`brand.css`, `assets/img/`)
 - [x] All Calendly links swapped for the real link
 - [x] No-email grep clean in the site files
-- [ ] Mintwood TaxDome portal set up and the Client Portal links swapped
+- [x] Mintwood client portal set up and the Client Portal links swapped
 - [ ] Automation page copy reviewed
 - [ ] Phone (279) 400-1850 dialed and verified
 - [ ] Every page read once on a phone
